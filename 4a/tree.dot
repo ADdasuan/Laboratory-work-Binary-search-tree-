@@ -1,0 +1,24 @@
+digraph G {
+  node [shape=circle, fontname="Arial", fontsize=12];
+  edge [arrowhead=vee];
+
+  "0x4de62f0" [label="12\ninfo: 1"];
+  "0x4de62f0" -> "0x4de6bb0" [label="L"];
+  "0x4de6bb0" [label="6\ninfo: 6"];
+  "0x4de6bb0" -> "0x4de6f10" [label="R"];
+  "0x4de6f10" [label="6\ninfo: 5544454"];
+  "0x4de6f10" -> "0x4de7010" [label="R"];
+  "0x4de7010" [label="6\ninfo: 5555"];
+  "0x4de62f0" -> "0x4de64b0" [label="R"];
+  "0x4de64b0" [label="30\ninfo: 2"];
+  "0x4de64b0" -> "0x4de6670" [label="L"];
+  "0x4de6670" [label="22\ninfo: 3"];
+  "0x4de6670" -> "0x4de69f0" [label="R"];
+  "0x4de69f0" [label="27\ninfo: 5"];
+  "0x4de64b0" -> "0x4de6830" [label="R"];
+  "0x4de6830" [label="52\ninfo: 4"];
+  "0x4de6830" -> "0x4de6d10" [label="L"];
+  "0x4de6d10" [label="30\ninfo: 332"];
+  "0x4de6d10" -> "0x4de6e10" [label="R"];
+  "0x4de6e10" [label="30\ninfo: 3232"];
+}
